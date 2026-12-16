@@ -36,7 +36,7 @@ class AdminOrderCRM {
     this.selectedColumns = new Set(this.tableStructure.map((col) => col.id));
 
     this.currentPage = 1;
-    this.rowsPerPage = 10;
+    this.rowsPerPage = 25;//jim on 16/12/2026
 
     // Add sorting state
     this.sortColumn = "orderdate";
